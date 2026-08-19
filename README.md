@@ -4,8 +4,10 @@
 Работает с официальной апишкой coinmarketcap
 
 ### Эндпоинты
-\currencies <br/>
-\currencies\\<currency_id>
+/currencies - получаем весь список криптовалют<br/>
+/currencies/<currency_id> - получаем данные по определенной криптовалюте 
 
 ### Фронтенд
 Для фронта использовал связку React + Vite. Верстка - TailWindCSS. Получает данные с бэка через асинхронную библиотеку axios 
+
+<img width="1351" height="915" alt="image" src="https://github.com/user-attachments/assets/4c9bfdd5-5b26-48b4-a104-1379b6114f29" />
